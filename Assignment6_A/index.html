@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Email and Password Verification</h2>
+
+    <input type="text" id="email" placeholder="Enter Email">
+
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button onclick="validateForm()">Login</button>
+
+    <h3 id="result"></h3>
+
+</div>
+
+<script>
+
+function validateForm() {
+
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    if(email.includes("@") && email.includes(".")) {
+
+        if(password.length >= 6) {
+            document.getElementById("result").innerHTML =
+            "Login Successful";
+        }
+        else {
+            document.getElementById("result").innerHTML =
+            "Password must contain at least 6 characters";
+        }
+
+    }
+    else {
+        document.getElementById("result").innerHTML =
+        "Invalid Email ID";
+    }
+}
+
+</script>
+
+</body>
+</html>

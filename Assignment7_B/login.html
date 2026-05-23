@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+</head>
+
+<body>
+
+<center>
+
+<h2>Online Book Store - Login</h2>
+
+<form onsubmit="loginMessage(); return false;">
+
+    <label>Email:</label><br>
+    <input type="email" required><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" required><br><br>
+
+    <input type="submit" value="Login">
+
+</form>
+
+<h3 id="result"></h3>
+
+<script>
+
+function loginMessage() {
+    document.getElementById("result").innerHTML =
+    "Login Successfully";
+}
+
+</script>
+
+</center>
+
+</body>
+</html>
